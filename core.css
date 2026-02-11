@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+/* html {
+  font-size: 62.5%;
+} */
+body {
+  font-family: "Share Tech Mono", monospace;
+  background-color: #050505;
+  color: #fcee0a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.container {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+}
+.title {
+  text-align: center;
+  margin-bottom: 3rem;
+  text-shadow: 2px 2px #00f0ff;
+  letter-spacing: 2px;
+}
+.accordion-item {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #fcee0a;
+  transition: all 0.3s ease;
+}
+.accordion-header {
+  padding: 15px 20px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1rem;
+  background: linear-gradient(90deg, transparent 0%, transparent 100%);
+  transition: background 0.3s;
+}
+.accordion-header:hover {
+  background: rgba(252, 238, 10, 0.1);
+}
+.icon {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #00f0ff;
+  transition: transform 0.3s ease;
+}
+.accordion-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-out;
+  background-color: #000;
+}
+.accordion-content {
+  padding: 20px;
+  color: #ccc;
+  line-height: 1.5;
+  border-top: 1px solid #333;
+}
+.accordion-item.active .accordion-header {
+  background: #fcee0a;
+  color: #000;
+}
+.accordion-item.active .icon {
+  color: #000;
+  transform: rotate(180deg);
+}
